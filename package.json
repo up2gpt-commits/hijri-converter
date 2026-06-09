@@ -1,0 +1,38 @@
+{
+  "name": "hijri-converter",
+  "version": "1.0.0",
+  "description": "Pure math Hijri/Islamic date converter. Part of Adwatak (adwatak.cloud)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "keywords": [
+    "hijri",
+    "islamic",
+    "calendar",
+    "date",
+    "converter",
+    "gregorian",
+    "umalqura"
+  ],
+  "author": "Adwatak",
+  "license": "MIT",
+  "homepage": "https://adwatak.cloud/tools/hijri-converter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adwatak/hijri-converter.git"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
